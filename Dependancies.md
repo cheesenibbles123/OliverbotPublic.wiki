@@ -15,7 +15,7 @@
 ### @discordjs/opus: ^0.3.2
 Main discordjs api is used
 ### btoa: ^1.2.1
-Optional package (not quite sure why I added it tbh)
+base 64 encoding and decoding usernames from the database
 ### canvas: ^2.6.1
 Custom rankcard which are dictated based upon which big ship a user has in their inventory
 ### fs: 0.0.1-security
