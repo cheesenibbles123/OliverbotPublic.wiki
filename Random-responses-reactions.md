@@ -1,0 +1,83 @@
+# Key words to trigger responses:
+
+### Random Gifs:
+ - Roll
+ - Jump
+ - Wave
+ - Happy
+ - Excited
+ - Ritual
+ - Alien
+ - Ree
+ - no way
+
+### Random Response:
+ - Bot
+ - Help
+ - Oliver
+ - Smoke
+ - No u
+ - Family
+ - Food
+ - Happy
+ - jarvis
+ - Wave
+ - Goose
+ - Minecraft
+ - praise
+ - Confused
+ - Dab
+ - Youtube
+ - Russia
+ - Soviet
+ - Tank
+ - Yes
+ - Alien
+ - Coffee
+ - Negative
+ - Correct
+ - Dyno
+ - Love
+ - ThisSmerk
+ - ThatSmerk
+ - Fortnite
+ - Caught
+ - Uk
+ - America
+ - Undertale
+ - Detected
+ - Wtf
+ - Tea
+ - Sweat
+ - Water
+ - Lava
+ - Beef
+ - Illegal
+ - Honk
+ - Frog
+ - Sad
+ - Archie
+ - Stealyoursoul
+ - Hidethepain
+ - Eat
+ - Pirate
+ - Ban
+ - Stop
+ - SpartanThinking
+ - SpartanTurtle
+ - Spartan
+ - 🤔
+ - Salt
+ - Yay
+
+### Random pirate Shit:
+ - Yarr
+ - Pirates / Pirate
+ - Hello
+ - Enemy / Enemies
+ - Storm
+ - Treasure
+ - Run
+ - Traitor
+ - Sword
+ - Loot
