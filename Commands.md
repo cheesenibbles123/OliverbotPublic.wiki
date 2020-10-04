@@ -25,6 +25,8 @@
   - Allows certain users to create a new reaction role
 * DeleteRole
   - Allows certain users to delete an existing reaction role
+* RefreshRoles
+  - Allows certain users to refresh the reaction role menu
 * Config
   - Allows certain users to enable/disable/alter frequency of commands
 * ExchangeRates
