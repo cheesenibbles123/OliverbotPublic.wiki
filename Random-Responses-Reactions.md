@@ -1,3 +1,6 @@
+# General information
+The bot has several different functions, one of which is randomly called each time a user sends a message, if then checks the contents of said messages, to see if it contains one (or more) key words to illicit a specific response. Below is a listing of the different keywords that can trigger a random response, alongside which type of response it gives.
+
 # Key words to trigger responses:
 
 ### Random Gifs:
