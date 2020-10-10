@@ -112,8 +112,6 @@
   - Posts underground stuff if in a specific server
 * Today
   - Get some information about a random death/birth/event that occurred on that day in history
-* Jeanie
-  - Chat bot (kinda borked)
 * Inspire
   - Get something inspirational
 * CheckNudity
