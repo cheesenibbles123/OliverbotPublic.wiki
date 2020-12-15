@@ -21,4 +21,4 @@ Currently there are but a few methods to spend your hard earned GC:
  - Some are cool to flex in your inventory
 2. Gambling it all away
 
-![Giraffe Coin Render](https://github.com/cheesenibbles123/yeold/blob/master/giraffeCoin.png)
+![Giraffe Coin Render](Images/giraffeCoin.png)
