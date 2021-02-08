@@ -1,6 +1,12 @@
 # Team Leaders
 
-Team leaders have special permissions within Alternion. They reserve their respective powers to add/remove team specific badges/sails/flags etc.
+Team leaders have special permissions within Alternion. They reserve their respective powers to add/remove team specific badges/sails/flags etc. This is done through adding the user to your team using the `Manage` command, or by removing them from your team using the `Remove` command.
+
+## Contents
+
+[Commands](#commands)
+- [ListMembers](#list-members)
+- [Manage](#manage)
 
 ## Commands
 
