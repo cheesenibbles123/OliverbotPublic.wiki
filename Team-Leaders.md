@@ -1,0 +1,28 @@
+# Team Leaders
+
+Team leaders have special permissions within Alternion. They reserve their respective powers to add/remove team specific badges/sails/flags etc.
+
+## Commands
+
+### ListMembers
+
+Usage:
+`;Alternion ListMembers`
+
+Result:
+![List Members](Images/listmembers.png)
+
+### Mamage
+
+Types:
+ - Remove
+ - Add
+
+UserID refers to their `Alternion ID`, individual players can get this information using the `;Alternion WhatsMyID` command. Alternativley listing the users within your team, will also display their IDs to the left of their name.
+
+Usage:
+`;Alternion Manage {Type} {UserID}`
+
+Result:
+![List Members](Images/add.png)
+![List Members](Images/remove.png)
