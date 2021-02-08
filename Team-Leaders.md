@@ -10,7 +10,7 @@ Usage:
 `;Alternion ListMembers`
 
 Result:
-![List Members](Images/listmembers.png)
+![List Members](Images/Altlistmembers.png)
 
 ### Mamage
 
@@ -24,5 +24,5 @@ Usage:
 `;Alternion Manage {Type} {UserID}`
 
 Result:
-![List Members](Images/add.png)
-![List Members](Images/remove.png)
+![List Members](Images/Altadd.png)
+![List Members](Images/Altremove.png)
