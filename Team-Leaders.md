@@ -14,7 +14,7 @@ Result:
 
 ![List Members](Images/Altlistmembers.png)
 
-### Mamage
+### Manage
 
 Types:
  - Remove
