@@ -5,8 +5,10 @@ Team leaders have special permissions within Alternion. They reserve their respe
 ## Contents
 
 [Commands](#commands)
-- [ListMembers](#list-members)
+- [ListMembers](#listmembers)
 - [Manage](#manage)
+- [ListMembers](#searchuser)
+- [Manage](#forceupdate)
 
 ## Commands
 
