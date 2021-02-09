@@ -36,3 +36,40 @@ Result:
 
 ![List Members](Images/Altadd.png)
 ![List Members](Images/Altremove.png)
+
+### SearchUser
+
+Types:
+- Discord
+- Steam
+
+IDs:
+- Discord ID
+- Steam ID
+
+Usage:
+
+`;Alternion SearchUser {Type} {ID}`
+
+Result:
+
+![Search Discord](Images/AltSearchDiscord.png)
+![Search Steam](Images/AltSearchSteam.png)
+
+### ForceUpdate
+
+Types:
+- Badge
+- MainSail
+- Sail
+- Flag
+
+TypeID refers to the flag/badge/sail ID, these can be found on the Alternion wiki pages, they are the same as if you were to assign a skin to yourself
+
+Usage:
+
+`;Alternion ForceUpdate {Type} {TypeID}`
+
+Result:
+
+![Force Update](Images/Altforceupdate.png)
