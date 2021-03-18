@@ -14,6 +14,10 @@ Team leaders have special permissions within Alternion. They reserve their respe
 
 ### ListMembers
 
+Description:
+
+Displays all members on your team.
+
 Usage:
 
 `;Alternion ListMembers`
@@ -23,6 +27,10 @@ Result:
 ![List Members](Images/Altlistmembers.png)
 
 ### Manage
+
+Description:
+
+Lets you either `add` or `remove` members from your team.
 
 Types:
  - Remove
@@ -40,6 +48,10 @@ Result:
 ![List Members](Images/Altremove.png)
 
 ### SearchUser
+
+Description:
+
+Allows you to search for users alternion ID, using either their steam or discord ID(s).
 
 Types:
 - Discord
@@ -60,6 +72,10 @@ Result:
 
 ### ForceUpdate
 
+Description:
+
+Updates every member on the team with the provided item + ID.
+
 Types:
 - Badge
 - MainSail
@@ -77,6 +93,10 @@ Result:
 ![Force Update](Images/Altforceupdate.png)
 
 ## ForceUpdateUser
+
+Description:
+
+Updates the specific member on the team with the provided item + ID.
 
 Types:
 - Badge
