@@ -9,6 +9,7 @@ Team leaders have special permissions within Alternion. They reserve their respe
 - [Manage](#manage)
 - [SearchUser](#searchuser)
 - [ForceUpdate](#forceupdate)
+- [ForceUpdateUser](#forceupdateuser)
 
 ## Commands
 
