@@ -66,7 +66,7 @@ Types:
 - Sail
 - Flag
 
-TypeID refers to the flag/badge/sail ID, these can be found on the Alternion wiki pages, they are the same as if you were to assign a skin to yourself
+TypeID refers to the flag/badge/sail ID, these can be found on the Alternion wiki pages, they are the same as if you were to assign a skin to yourself.
 
 Usage:
 
@@ -75,3 +75,21 @@ Usage:
 Result:
 
 ![Force Update](Images/Altforceupdate.png)
+
+## ForceUpdateUser
+
+Types:
+- Badge
+- MainSail
+- Sail
+- Flag
+
+TypeID refers to the flag/badge/sail ID, these can be found on the Alternion wiki pages, they are the same as if you were to assign a skin to yourself.
+
+Usage:
+
+`;Alternion ForceUpdateUser {Type} {TypeID} {AlternionID}`
+
+Result:
+
+![Force Update User](Altforceupdateuser.png)
