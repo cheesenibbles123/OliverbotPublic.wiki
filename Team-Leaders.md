@@ -87,11 +87,7 @@ TypeID refers to the flag/badge/sail ID, these can be found on the Alternion wik
 
 Usage:
 
-`;Alternion ForceUpdate {Type} {TypeID}`
-
-Result:
-
-![Force Update](Images/Altforceupdate.png)
+`;Alternion Update team {Type} {TypeID}`
 
 ## ForceUpdateUser
 
@@ -109,8 +105,4 @@ TypeID refers to the flag/badge/sail ID, these can be found on the Alternion wik
 
 Usage:
 
-`;Alternion ForceUpdateUser {Type} {TypeID} {AlternionID}`
-
-Result:
-
-![Force Update User](Altforceupdateuser.png)
+`;Alternion Update user {Type} {TypeID} {UserAlternionID}`
